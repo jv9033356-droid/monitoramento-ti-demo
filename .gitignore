@@ -1,0 +1,18 @@
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Bancos e dumps (só o exemplo fictício é versionado)
+*.sql
+!banco/estrutura.sql
+!banco/dados_ficticios.sql
+
+# Gerados
+*.log
+*.pdf
+*.bak*
+vendor/
+node_modules/
+__pycache__/
+.venv/
